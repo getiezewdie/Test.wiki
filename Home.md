@@ -6,5 +6,10 @@ Welcome to the Test wiki!
 4. [Second Repast Demo](https://code.google.com/p/repast-demos/w/list)
 5. [Agent-based Modeling Tutorials](http://www.shodor.org/tutorials/agentSheets/GettingStarted)
 6. [Repast Simphony External Analysis Tools](http://repast.sourceforge.net/download-extras.php)
+7. [Agent-Based Modeling in R](https://marcosmolla.wordpress.com/2015/07/16/an-introduction-to-agent-based-modelling-in-r/)
+8.  [Why agent-based modeling](http://www.agent-based-models.com/blog/resources/discussion-groups/)
+9.  [Repast Demo Three](https://code.google.com/p/cscs-repast-demos/wiki/AntDescription)
+10. [Repast Mailing List](http://sourceforge.net/p/repast/mailman/repast-interest/)
+11. []()
 
 
