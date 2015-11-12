@@ -10,6 +10,9 @@ Welcome to the Test wiki!
 8.  [Why agent-based modeling](http://www.agent-based-models.com/blog/resources/discussion-groups/)
 9.  [Repast Demo Three](https://code.google.com/p/cscs-repast-demos/wiki/AntDescription)
 10. [Repast Mailing List](http://sourceforge.net/p/repast/mailman/repast-interest/)
-11. []()
+11. [Modeling Commons](http://modelingcommons.org/account/login)
+12. [Conferences](http://www.agent-based-models.com/blog/resources/conferences/)
+13. [Agent-based modeling with GIS](http://www.gisagents.org/2006/10/repast-simphony.html)
+14. []()
 
 
