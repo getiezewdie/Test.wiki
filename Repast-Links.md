@@ -16,4 +16,6 @@ Welcome to the Test wiki!
 14. [Agent-based platforms from openabm](https://www.openabm.org/page/modeling-platforms)
 15. []()
 
-
+Agent-communication
+1. Hierarchicies
+2. 
