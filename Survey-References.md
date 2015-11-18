@@ -1,1 +1,2 @@
-[Net Migration](www.netmigration.wisc.edu)
+
+[Net Migration Link](http://www.netmigration.wisc.edu/)
