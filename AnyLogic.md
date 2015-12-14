@@ -4,4 +4,5 @@
 4. [Sensitivity Analysis](https://www.youtube.com/watch?v=7GGanOfVmKI&index=125&list=PLcAxwev2PmV-TS30qjfC1dFVm4ZvyvP6n)
 5. [Model with open population](https://www.youtube.com/watch?v=5tw57B75j_Q)
 6. [Hierarchical Transitions](https://www.youtube.com/watch?v=7fIsjDwvPjE&index=3&list=PLcAxwev2PmV9tXW5JLlnFJPDkhQmDMo45)
+7. [All agent-based lectures 2014](http://argentum.usask.ca/courses/NCSU-UNC-ABM-Bootcamp-2014)
 
