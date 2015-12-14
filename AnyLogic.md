@@ -5,4 +5,5 @@
 5. [Model with open population](https://www.youtube.com/watch?v=5tw57B75j_Q)
 6. [Hierarchical Transitions](https://www.youtube.com/watch?v=7fIsjDwvPjE&index=3&list=PLcAxwev2PmV9tXW5JLlnFJPDkhQmDMo45)
 7. [All agent-based lectures 2014](http://argentum.usask.ca/courses/NCSU-UNC-ABM-Bootcamp-2014)
+8. [ABM Boot camp 2014](http://argentum.usask.ca/course-id/ncsu-unc-abm-bootcamp-2014)
 
