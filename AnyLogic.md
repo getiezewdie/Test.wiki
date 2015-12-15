@@ -6,4 +6,5 @@
 6. [Hierarchical Transitions](https://www.youtube.com/watch?v=7fIsjDwvPjE&index=3&list=PLcAxwev2PmV9tXW5JLlnFJPDkhQmDMo45)
 7. [All agent-based lectures 2014](http://argentum.usask.ca/courses/NCSU-UNC-ABM-Bootcamp-2014)
 8. [ABM Boot camp 2014](http://argentum.usask.ca/course-id/ncsu-unc-abm-bootcamp-2014)
+9. [Nova birth and death](http://www.novamodeler.com/tut/)
 
