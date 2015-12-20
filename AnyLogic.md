@@ -7,4 +7,4 @@
 7. [All agent-based lectures 2014](http://argentum.usask.ca/courses/NCSU-UNC-ABM-Bootcamp-2014)
 8. [ABM Boot camp 2014](http://argentum.usask.ca/course-id/ncsu-unc-abm-bootcamp-2014)
 9. [Nova birth and death](http://www.novamodeler.com/tut/)
-
+10. [Continous Aging](http://argentum.usask.ca/unc-abm-bootcamp-2014/3/recordings/unc2014-continuous-aging-2)
