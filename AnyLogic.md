@@ -14,6 +14,7 @@
 9. [Nova birth and death](http://www.novamodeler.com/tut/)
 10. [Continous Aging](http://argentum.usask.ca/unc-abm-bootcamp-2014/3/recordings/unc2014-continuous-aging-2)
 11. [open population with traceln](https://www.youtube.com/watch?v=z_IJZxtLXYY)
+12. [FYI](https://www.youtube.com/playlist?list=PLcAxwev2PmV87TkWVg2ygK23lR5lFz-A1)
 12. [Not best open population](https://www.youtube.com/watch?v=NH8Fuk8Efu8)
 13. [Introducing Continuous and Discrete Heterogeneity ](https://www.youtube.com/watch?v=lRqsuJa5pRw&list=PLcAxwev2PmV_vG_5ZJl8GB-sf0R0hiNEk&index=3)
 14. [ABM Tutorial](http://www.cs.nott.ac.uk/~pszps/g54sim/)
