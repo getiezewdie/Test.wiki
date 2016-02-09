@@ -20,3 +20,4 @@
 14. [ABM Tutorial](http://www.cs.nott.ac.uk/~pszps/g54sim/)
 15. [Traffic Signal](https://www.youtube.com/playlist?list=PLLGIZCXnKbU6VRkvB99Qciw8P6mZfZZtw)
 16. [Anylogic Other Video](http://www.anylogic.com/education-videos)
+17. [GIS model in AnyLogic](https://www.youtube.com/watch?v=xSXUMX2HOL4)
