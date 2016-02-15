@@ -1,3 +1,4 @@
+1. [Scatter Plot of Income vs. Infective](https://www.youtube.com/watch?v=k_1lzurd0rE)
 1. [Exporting AnyLogic Results into Excel](https://www.youtube.com/watch?v=kxYoMgzrgGs)
 1. [Adding Multiple Types of Statistics to an AnyLogic](https://www.youtube.com/watch?v=NMNGTojl_BA)
 1. [Achieving Continuous Aging](https://www.youtube.com/watch?v=BtJEtq9rHXg)
