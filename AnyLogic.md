@@ -1,4 +1,5 @@
-1. [Counting Race](https://www.youtube.com/watch?v=V_pLClvY-2U)
+1. [Accumulating Cumulative Count](https://www.youtube.com/watch?v=jXGlC0To8_c&index=8&list=PLcAxwev2PmV9tXW5JLlnFJPDkhQmDMo45)
+1.[Counting Race](https://www.youtube.com/watch?v=V_pLClvY-2U)
 1. [Scatter Plot of Income vs. Infective](https://www.youtube.com/watch?v=k_1lzurd0rE)
 1. [Exporting AnyLogic Results into Excel](https://www.youtube.com/watch?v=kxYoMgzrgGs)
 1. [Adding Multiple Types of Statistics to an AnyLogic](https://www.youtube.com/watch?v=NMNGTojl_BA)
